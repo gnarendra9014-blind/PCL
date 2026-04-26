@@ -1,0 +1,228 @@
+2026-04-09 01:18:30 | detection.detector   | INFO    | DamageDetector initialised — model=yolov8n.pt  conf=0.25  iou=0.45  device=auto
+2026-04-09 01:18:30 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-09 01:18:30 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-09 01:27:56 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM.mp4 → job cbfc9abe-f704-467e-a088-fede98afa1c5
+2026-04-09 01:27:56 | api.main             | INFO    | Starting video processing job: cbfc9abe-f704-467e-a088-fede98afa1c5
+2026-04-09 01:28:39 | api.main             | INFO    | Video processing complete: cbfc9abe-f704-467e-a088-fede98afa1c5 — 549 frames, 1104 detections, 12.7 FPS
+2026-04-09 01:36:07 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job a10b37d2-2ab1-4e90-8d73-cc0ea1a2feb1
+2026-04-09 01:36:07 | api.main             | INFO    | Starting video processing job: a10b37d2-2ab1-4e90-8d73-cc0ea1a2feb1
+2026-04-09 01:36:47 | api.main             | INFO    | Video processing complete: a10b37d2-2ab1-4e90-8d73-cc0ea1a2feb1 — 595 frames, 644 detections, 14.8 FPS
+2026-04-09 01:47:40 | train                | INFO    | ============================================================
+2026-04-09 01:47:40 | train                | INFO    |   ROAD SAFETY AI — TRAINING STARTED
+2026-04-09 01:47:40 | train                | INFO    | ============================================================
+2026-04-09 01:47:40 | train                | INFO    |   Model:      yolov8n.pt
+2026-04-09 01:47:40 | train                | INFO    |   Data:       data/dataset.yaml
+2026-04-09 01:47:40 | train                | INFO    |   Epochs:     50
+2026-04-09 01:47:40 | train                | INFO    |   Image size: 640
+2026-04-09 01:47:40 | train                | INFO    |   Batch size: 16
+2026-04-09 01:47:40 | train                | INFO    |   Device:     auto
+2026-04-09 01:47:40 | train                | INFO    |   Optimizer:  SGD (lr=0.0100, momentum=0.937)
+2026-04-09 01:47:40 | train                | INFO    |   Scheduler:  CosineAnnealing
+2026-04-09 01:47:40 | train                | INFO    |   Patience:   20 (early stopping)
+2026-04-09 01:47:40 | train                | INFO    | ============================================================
+2026-04-09 01:50:29 | train                | INFO    | ============================================================
+2026-04-09 01:50:29 | train                | INFO    |   ROAD SAFETY AI — TRAINING STARTED
+2026-04-09 01:50:29 | train                | INFO    | ============================================================
+2026-04-09 01:50:29 | train                | INFO    |   Model:      yolov8n.pt
+2026-04-09 01:50:29 | train                | INFO    |   Data:       data/dataset.yaml
+2026-04-09 01:50:29 | train                | INFO    |   Epochs:     10
+2026-04-09 01:50:29 | train                | INFO    |   Image size: 640
+2026-04-09 01:50:29 | train                | INFO    |   Batch size: 4
+2026-04-09 01:50:29 | train                | INFO    |   Device:     auto
+2026-04-09 01:50:29 | train                | INFO    |   Optimizer:  SGD (lr=0.0100, momentum=0.937)
+2026-04-09 01:50:29 | train                | INFO    |   Scheduler:  CosineAnnealing
+2026-04-09 01:50:29 | train                | INFO    |   Patience:   20 (early stopping)
+2026-04-09 01:50:29 | train                | INFO    | ============================================================
+2026-04-09 01:52:11 | train                | INFO    | ============================================================
+2026-04-09 01:52:11 | train                | INFO    |   ROAD SAFETY AI — TRAINING STARTED
+2026-04-09 01:52:11 | train                | INFO    | ============================================================
+2026-04-09 01:52:11 | train                | INFO    |   Model:      yolov8n.pt
+2026-04-09 01:52:11 | train                | INFO    |   Data:       data/dataset.yaml
+2026-04-09 01:52:11 | train                | INFO    |   Epochs:     10
+2026-04-09 01:52:11 | train                | INFO    |   Image size: 640
+2026-04-09 01:52:11 | train                | INFO    |   Batch size: 4
+2026-04-09 01:52:11 | train                | INFO    |   Device:     auto
+2026-04-09 01:52:11 | train                | INFO    |   Optimizer:  SGD (lr=0.0100, momentum=0.937)
+2026-04-09 01:52:11 | train                | INFO    |   Scheduler:  CosineAnnealing
+2026-04-09 01:52:11 | train                | INFO    |   Patience:   20 (early stopping)
+2026-04-09 01:52:11 | train                | INFO    | ============================================================
+2026-04-09 01:53:31 | train                | INFO    | ============================================================
+2026-04-09 01:53:31 | train                | INFO    |   ROAD SAFETY AI — TRAINING STARTED
+2026-04-09 01:53:31 | train                | INFO    | ============================================================
+2026-04-09 01:53:31 | train                | INFO    |   Model:      yolov8n.pt
+2026-04-09 01:53:31 | train                | INFO    |   Data:       data/dataset.yaml
+2026-04-09 01:53:31 | train                | INFO    |   Epochs:     10
+2026-04-09 01:53:31 | train                | INFO    |   Image size: 640
+2026-04-09 01:53:31 | train                | INFO    |   Batch size: 4
+2026-04-09 01:53:31 | train                | INFO    |   Device:     auto
+2026-04-09 01:53:31 | train                | INFO    |   Optimizer:  SGD (lr=0.0100, momentum=0.937)
+2026-04-09 01:53:31 | train                | INFO    |   Scheduler:  CosineAnnealing
+2026-04-09 01:53:31 | train                | INFO    |   Patience:   20 (early stopping)
+2026-04-09 01:53:31 | train                | INFO    | ============================================================
+2026-04-09 01:54:50 | train                | INFO    | ============================================================
+2026-04-09 01:54:50 | train                | INFO    |   TRAINING COMPLETE — 1.3 minutes
+2026-04-09 01:54:50 | train                | INFO    | ============================================================
+2026-04-09 01:54:50 | train                | INFO    | Running validation evaluation...
+2026-04-09 01:54:52 | train                | INFO    | Metrics saved: runs/train\road_safety_model\metrics.json
+2026-04-09 01:54:52 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 01:54:52 | train                | INFO    |   PERFORMANCE SUMMARY
+2026-04-09 01:54:52 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 01:54:52 | train                | INFO    |   mAP@0.5:     66.8%
+2026-04-09 01:54:52 | train                | INFO    |   mAP@0.5:0.95: 44.6%
+2026-04-09 01:54:52 | train                | INFO    |   Precision:    0.5%
+2026-04-09 01:54:52 | train                | INFO    |   Recall:       100.0%
+2026-04-09 01:54:52 | train                | INFO    |   F1 Score:     0.0094
+2026-04-09 01:54:52 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 01:56:36 | train                | INFO    | ============================================================
+2026-04-09 01:56:36 | train                | INFO    |   ROAD SAFETY AI — TRAINING STARTED
+2026-04-09 01:56:36 | train                | INFO    | ============================================================
+2026-04-09 01:56:36 | train                | INFO    |   Model:      yolov8n.pt
+2026-04-09 01:56:36 | train                | INFO    |   Data:       data/dataset.yaml
+2026-04-09 01:56:36 | train                | INFO    |   Epochs:     50
+2026-04-09 01:56:36 | train                | INFO    |   Image size: 640
+2026-04-09 01:56:36 | train                | INFO    |   Batch size: 4
+2026-04-09 01:56:36 | train                | INFO    |   Device:     auto
+2026-04-09 01:56:36 | train                | INFO    |   Optimizer:  SGD (lr=0.0100, momentum=0.937)
+2026-04-09 01:56:36 | train                | INFO    |   Scheduler:  CosineAnnealing
+2026-04-09 01:56:36 | train                | INFO    |   Patience:   20 (early stopping)
+2026-04-09 01:56:36 | train                | INFO    | ============================================================
+2026-04-09 02:02:58 | train                | INFO    | ============================================================
+2026-04-09 02:02:58 | train                | INFO    |   TRAINING COMPLETE — 6.4 minutes
+2026-04-09 02:02:58 | train                | INFO    | ============================================================
+2026-04-09 02:02:58 | train                | INFO    | Running validation evaluation...
+2026-04-09 02:03:00 | train                | INFO    | Metrics saved: runs/train\road_safety_model\metrics.json
+2026-04-09 02:03:00 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 02:03:00 | train                | INFO    |   PERFORMANCE SUMMARY
+2026-04-09 02:03:00 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 02:03:00 | train                | INFO    |   mAP@0.5:     99.5%
+2026-04-09 02:03:00 | train                | INFO    |   mAP@0.5:0.95: 80.0%
+2026-04-09 02:03:00 | train                | INFO    |   Precision:    98.4%
+2026-04-09 02:03:00 | train                | INFO    |   Recall:       100.0%
+2026-04-09 02:03:00 | train                | INFO    |   F1 Score:     0.9918
+2026-04-09 02:03:00 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 02:07:42 | detection.detector   | WARNING | Could not load model 'runs/train/road_safety_model/weights/best.pt': [Errno 2] No such file or directory: 'runs\\train\\road_safety_model\\weights\\best.pt'
+2026-04-09 02:09:08 | detection.detector   | INFO    | DamageDetector initialised — model=runs\detect\runs\train\road_safety_model\weights\best.pt  conf=0.25  iou=0.45  device=auto
+2026-04-09 02:12:03 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 0c4f82c6-5c1f-4694-bd1d-a054fcfe6522
+2026-04-09 02:12:03 | api.main             | INFO    | Starting video processing job: 0c4f82c6-5c1f-4694-bd1d-a054fcfe6522
+2026-04-09 02:12:46 | api.main             | INFO    | Video processing complete: 0c4f82c6-5c1f-4694-bd1d-a054fcfe6522 — 595 frames, 644 detections, 13.8 FPS
+2026-04-09 02:19:23 | detection.detector   | INFO    | DamageDetector initialised — model=runs\detect\runs\train\road_safety_model\weights\best.pt  conf=0.25  iou=0.45  device=auto
+2026-04-09 02:24:12 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.50  iou=0.45  device=auto
+2026-04-09 02:24:12 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-09 02:24:12 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-09 02:25:00 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.50  iou=0.45  device=auto
+2026-04-09 02:25:00 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-09 02:25:00 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-09 02:25:53 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 53beaac4-71ec-458f-b993-ce64352c2744
+2026-04-09 02:25:53 | api.main             | INFO    | Starting video processing job: 53beaac4-71ec-458f-b993-ce64352c2744
+2026-04-09 02:26:29 | api.main             | INFO    | Video processing complete: 53beaac4-71ec-458f-b993-ce64352c2744 — 595 frames, 240 detections, 16.4 FPS
+2026-04-09 02:26:32 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 78f01e03-cf77-41dd-b0a9-7203f6450786
+2026-04-09 02:26:32 | api.main             | INFO    | Starting video processing job: 78f01e03-cf77-41dd-b0a9-7203f6450786
+2026-04-09 02:27:18 | api.main             | INFO    | Video processing complete: 78f01e03-cf77-41dd-b0a9-7203f6450786 — 595 frames, 240 detections, 12.9 FPS
+2026-04-09 02:31:01 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 33189a47-e8e9-45a0-9d84-e8797b909791
+2026-04-09 02:31:01 | api.main             | INFO    | Starting video processing job: 33189a47-e8e9-45a0-9d84-e8797b909791
+2026-04-09 02:31:39 | api.main             | INFO    | Video processing complete: 33189a47-e8e9-45a0-9d84-e8797b909791 — 595 frames, 240 detections, 15.5 FPS
+2026-04-09 02:36:24 | train                | INFO    | ============================================================
+2026-04-09 02:36:24 | train                | INFO    |   ROAD SAFETY AI — TRAINING STARTED
+2026-04-09 02:36:24 | train                | INFO    | ============================================================
+2026-04-09 02:36:24 | train                | INFO    |   Model:      yolov8n.pt
+2026-04-09 02:36:24 | train                | INFO    |   Data:       data/dataset.yaml
+2026-04-09 02:36:24 | train                | INFO    |   Epochs:     50
+2026-04-09 02:36:24 | train                | INFO    |   Image size: 640
+2026-04-09 02:36:24 | train                | INFO    |   Batch size: 8
+2026-04-09 02:36:24 | train                | INFO    |   Device:     auto
+2026-04-09 02:36:24 | train                | INFO    |   Optimizer:  SGD (lr=0.0100, momentum=0.937)
+2026-04-09 02:36:24 | train                | INFO    |   Scheduler:  CosineAnnealing
+2026-04-09 02:36:24 | train                | INFO    |   Patience:   20 (early stopping)
+2026-04-09 02:36:24 | train                | INFO    | ============================================================
+2026-04-09 06:10:11 | train                | INFO    | ============================================================
+2026-04-09 06:10:11 | train                | INFO    |   TRAINING COMPLETE — 213.8 minutes
+2026-04-09 06:10:11 | train                | INFO    | ============================================================
+2026-04-09 06:10:11 | train                | INFO    | Running validation evaluation...
+2026-04-09 06:10:30 | train                | INFO    | Metrics saved: runs/train\road_safety_model\metrics.json
+2026-04-09 06:10:30 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 06:10:30 | train                | INFO    |   PERFORMANCE SUMMARY
+2026-04-09 06:10:30 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 06:10:30 | train                | INFO    |   mAP@0.5:     98.6%
+2026-04-09 06:10:30 | train                | INFO    |   mAP@0.5:0.95: 84.6%
+2026-04-09 06:10:30 | train                | INFO    |   Precision:    98.9%
+2026-04-09 06:10:30 | train                | INFO    |   Recall:       97.0%
+2026-04-09 06:10:30 | train                | INFO    |   F1 Score:     0.9794
+2026-04-09 06:10:30 | train                | INFO    | ══════════════════════════════════════════════════
+2026-04-09 08:37:53 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 2b27572c-abd3-4fd0-8078-f813d6d46114
+2026-04-09 08:37:53 | api.main             | INFO    | Starting video processing job: 2b27572c-abd3-4fd0-8078-f813d6d46114
+2026-04-09 08:38:27 | api.main             | INFO    | Video processing complete: 2b27572c-abd3-4fd0-8078-f813d6d46114 — 595 frames, 240 detections, 17.2 FPS
+2026-04-09 09:06:51 | detection.detector   | INFO    | DamageDetector initialised — model=runs\detect\runs\train\road_safety_model\weights\best.pt  conf=0.50  iou=0.45  device=auto
+2026-04-23 09:37:38 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.50  iou=0.45  device=auto
+2026-04-23 09:37:38 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-23 09:37:38 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-23 11:20:17 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job f27c01fe-7c89-4690-a15d-665041e4f80f
+2026-04-23 11:20:17 | api.main             | INFO    | Starting video processing job: f27c01fe-7c89-4690-a15d-665041e4f80f
+2026-04-23 11:20:58 | api.main             | INFO    | Video processing complete: f27c01fe-7c89-4690-a15d-665041e4f80f — 595 frames, 2295 detections, 14.6 FPS
+2026-04-23 11:24:24 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.75  iou=0.50  device=auto
+2026-04-23 11:24:24 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-23 11:24:24 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-23 11:25:07 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 5880464e-e317-44de-b65c-22c00f5f8c44
+2026-04-23 11:25:07 | api.main             | INFO    | Starting video processing job: 5880464e-e317-44de-b65c-22c00f5f8c44
+2026-04-23 11:25:42 | api.main             | INFO    | Video processing complete: 5880464e-e317-44de-b65c-22c00f5f8c44 — 595 frames, 546 detections, 17.2 FPS
+2026-04-23 11:39:46 | api.main             | INFO    | Damage detection request: test_damaged_rural.png (1142010 bytes)
+2026-04-23 11:39:46 | api.main             | INFO    | Detected 0 objects (H:0 M:0 L:0)
+2026-04-23 11:39:48 | api.main             | INFO    | Lane detection request: test_damaged_rural.png
+2026-04-23 11:43:21 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.60  iou=0.50  device=auto
+2026-04-23 11:43:21 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-23 11:43:21 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-23 11:44:03 | api.main             | INFO    | Damage detection request: test_pothole.png (1183214 bytes)
+2026-04-23 11:44:03 | api.main             | INFO    | Detected 1 objects (H:1 M:0 L:0)
+2026-04-23 11:44:05 | api.main             | INFO    | Lane detection request: test_pothole.png
+2026-04-23 11:44:10 | api.main             | INFO    | Damage detection request: test_pothole.png (1183214 bytes)
+2026-04-23 11:44:10 | api.main             | INFO    | Detected 1 objects (H:1 M:0 L:0)
+2026-04-23 11:44:12 | api.main             | INFO    | Lane detection request: test_pothole.png
+2026-04-23 11:47:18 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.45  iou=0.50  device=auto
+2026-04-23 11:47:18 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-23 11:47:18 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-23 11:50:49 | api.main             | INFO    | Damage detection request: test_pothole.png (1183214 bytes)
+2026-04-23 11:50:50 | api.main             | INFO    | Detected 4 objects (H:1 M:3 L:0)
+2026-04-23 11:50:52 | api.main             | INFO    | Lane detection request: test_pothole.png
+2026-04-23 12:06:57 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.55  iou=0.50  device=auto
+2026-04-23 12:06:57 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-23 12:06:57 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-23 12:16:52 | api.main             | INFO    | Damage detection request: test_pothole.png (1183214 bytes)
+2026-04-23 12:16:52 | api.main             | INFO    | Detected 2 objects (H:1 M:1 L:0)
+2026-04-23 12:16:54 | api.main             | INFO    | Lane detection request: test_pothole.png
+2026-04-23 13:20:26 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 55e9104e-5efc-4eed-a678-0098b34ac99f
+2026-04-23 13:20:26 | api.main             | INFO    | Starting video processing job: 55e9104e-5efc-4eed-a678-0098b34ac99f
+2026-04-23 13:21:32 | api.main             | INFO    | Video processing complete: 55e9104e-5efc-4eed-a678-0098b34ac99f — 595 frames, 1885 detections, 9.0 FPS
+2026-04-23 13:35:13 | api.main             | INFO    | Batch damage detection: 1 images
+2026-04-23 13:35:28 | api.main             | INFO    | Batch damage detection: 1 images
+2026-04-23 13:36:11 | api.main             | INFO    | Video upload: test_video.mp4 → job e645dd06-e2a5-4fe8-8052-bd06ba366eaf
+2026-04-23 13:36:11 | api.main             | INFO    | Starting video processing job: e645dd06-e2a5-4fe8-8052-bd06ba366eaf
+2026-04-23 13:36:11 | api.main             | INFO    | Video upload: test_video.mp4 → job 82883a28-2cc9-4f58-85e2-2a769215b9a6
+2026-04-23 13:36:11 | api.main             | INFO    | Starting video processing job: 82883a28-2cc9-4f58-85e2-2a769215b9a6
+2026-04-23 13:38:00 | api.main             | INFO    | Video processing complete: e645dd06-e2a5-4fe8-8052-bd06ba366eaf — 549 frames, 1268 detections, 5.0 FPS
+2026-04-23 13:38:00 | api.main             | INFO    | Video processing complete: 82883a28-2cc9-4f58-85e2-2a769215b9a6 — 549 frames, 1268 detections, 5.0 FPS
+2026-04-23 13:39:45 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 1e992ed9-5c70-4e4f-bd1d-ce73d5f9bc03
+2026-04-23 13:39:45 | api.main             | INFO    | Starting video processing job: 1e992ed9-5c70-4e4f-bd1d-ce73d5f9bc03
+2026-04-23 13:40:40 | api.main             | INFO    | Video processing complete: 1e992ed9-5c70-4e4f-bd1d-ce73d5f9bc03 — 595 frames, 1885 detections, 10.9 FPS
+2026-04-23 13:47:16 | detection.detector   | INFO    | DamageDetector initialised — model=runs/detect/runs/train/road_safety_model/weights/best.pt  conf=0.50  iou=0.45  device=auto
+2026-04-23 13:47:16 | lane.lane_detector   | INFO    | LaneDetector initialised — roi_top=0.55  alpha=0.40
+2026-04-23 13:47:16 | api.main             | INFO    | Starting Road Safety AI API on 0.0.0.0:8000
+2026-04-23 13:48:22 | api.main             | INFO    | Video upload: WhatsApp Video 2026-04-03 at 9.18.59 PM (1).mp4 → job 68ba277f-42e0-45f8-9219-17d2647c174f
+2026-04-23 13:48:22 | api.main             | INFO    | Starting video processing job: 68ba277f-42e0-45f8-9219-17d2647c174f
+2026-04-23 13:49:23 | api.main             | INFO    | Video processing complete: 68ba277f-42e0-45f8-9219-17d2647c174f — 595 frames, 2290 detections, 9.6 FPS
+2026-04-23 13:56:57 | api.main             | INFO    | Video upload: demo_dashcam.mp4 → job 7b6d7d8c-046c-4276-80a9-fce5fb0ff5c9
+2026-04-23 13:56:57 | api.main             | INFO    | Starting video processing job: 7b6d7d8c-046c-4276-80a9-fce5fb0ff5c9
+2026-04-23 13:56:57 | api.main             | INFO    | Video upload: demo_dashcam.mp4 → job e80286a4-180e-468a-9603-cd26fa700e32
+2026-04-23 13:56:57 | api.main             | INFO    | Starting video processing job: e80286a4-180e-468a-9603-cd26fa700e32
+2026-04-23 13:57:00 | api.main             | INFO    | Video upload: demo_dashcam.mp4 → job fdb8b9bd-00ad-4b7c-9c42-297f58d17c6c
+2026-04-23 13:57:00 | api.main             | INFO    | Starting video processing job: fdb8b9bd-00ad-4b7c-9c42-297f58d17c6c
+2026-04-23 13:59:21 | api.main             | INFO    | Video upload: test_video.mp4 → job c4264792-ef53-478b-81b0-1009f44f53a0
+2026-04-23 13:59:21 | api.main             | INFO    | Starting video processing job: c4264792-ef53-478b-81b0-1009f44f53a0
+2026-04-23 14:01:41 | api.main             | INFO    | Video upload: test_video.mp4 → job 951e7497-a649-4805-96b7-1eb4e3a0fdd6
+2026-04-23 14:01:41 | api.main             | INFO    | Starting video processing job: 951e7497-a649-4805-96b7-1eb4e3a0fdd6
+2026-04-23 14:02:10 | api.main             | INFO    | Video upload: test_video.mp4 → job 62a3c865-4680-49e3-be3f-40eea8ab51d1
+2026-04-23 14:02:10 | api.main             | INFO    | Starting video processing job: 62a3c865-4680-49e3-be3f-40eea8ab51d1
+2026-04-23 14:04:24 | api.main             | INFO    | Video processing complete: c4264792-ef53-478b-81b0-1009f44f53a0 — 549 frames, 1633 detections, 1.8 FPS
+2026-04-23 14:06:08 | api.main             | INFO    | Video processing complete: 7b6d7d8c-046c-4276-80a9-fce5fb0ff5c9 — 1190 frames, 1303 detections, 2.2 FPS
+2026-04-23 14:06:09 | api.main             | INFO    | Video processing complete: e80286a4-180e-468a-9603-cd26fa700e32 — 1190 frames, 1303 detections, 2.2 FPS
+2026-04-23 14:06:14 | api.main             | INFO    | Video processing complete: fdb8b9bd-00ad-4b7c-9c42-297f58d17c6c — 1190 frames, 1303 detections, 2.1 FPS
+2026-04-23 14:06:29 | api.main             | INFO    | Video processing complete: 951e7497-a649-4805-96b7-1eb4e3a0fdd6 — 549 frames, 1633 detections, 1.9 FPS
+2026-04-23 14:06:36 | api.main             | INFO    | Video processing complete: 62a3c865-4680-49e3-be3f-40eea8ab51d1 — 549 frames, 1633 detections, 2.1 FPS

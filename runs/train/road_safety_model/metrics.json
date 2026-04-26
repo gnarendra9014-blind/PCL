@@ -1,0 +1,17 @@
+{
+  "training_time_minutes": 213.78,
+  "epochs_completed": 50,
+  "model": "yolov8n.pt",
+  "img_size": 640,
+  "batch_size": 8,
+  "mAP50": 0.986,
+  "mAP50_95": 0.8457,
+  "precision": 0.989,
+  "recall": 0.97,
+  "per_class_AP50": {
+    "pothole": 0.9879,
+    "crack": 0.9798,
+    "damage": 0.9903
+  },
+  "f1_score": 0.9794
+}
